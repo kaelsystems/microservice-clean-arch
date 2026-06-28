@@ -1,0 +1,12 @@
+{
+  "name": "microservice-clean-arch",
+  "version": "1.0.0",
+  "description": "Este projeto demonstra a aplicação de **Clean Architecture** em um microserviço Node.js, garantindo independência de frameworks e testabilidade.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
